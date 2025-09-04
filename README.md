@@ -1,2 +1,2 @@
 # strong-women.github.io
-Сайт поддержки мама - Strong Women 
+Сайт поддержки мам - Strong Women 
